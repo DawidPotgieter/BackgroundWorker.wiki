@@ -1,5 +1,3 @@
-# Documentation
-
 ## Sections
 * **[Getting Started](Getting-Started)**
 * **[Creating Jobs](Creating-Jobs)**
