@@ -42,7 +42,8 @@ connectionStringName="BackgroundWorkerConnectionString" />
 * Now look at the main config section (you won't really have to change anything here) :
 ```xml
 <BackgroundWorkerService.Logic.Implementation.Internal.Providers.Configuration.ConfigSettingsProvider PollFrequency="00:00:01.000" ShutdownTimeout="00:01:00" InstanceName="">
-  <JobStore type="BackgroundWorkerService.Logic.Implementation.JobStore.RamJobStore, BackgroundWorkerService.Logic" settingsProviderType="BackgroundWorkerService.Logic.Implementation.Internal.Providers.ConfigRamJobsStoreSettingsProvider, BackgroundWorkerService.Logic" />
+  <JobStore type="BackgroundWorkerService.Logic.Implementation.JobStore.Linq2Sql.Linq2SqlJobStore, BackgroundWorkerService.Logic"
+settingsProviderType="BackgroundWorkerService.Logic.Implementation.Internal.Providers.Linq2SqlSettingsProvider, BackgroundWorkerService.Logic" />
     <Queues>
       <Queue Id="0" ThreadCount="50" type="BackgroundWorkerService.Logic.Implementation.Internal.ThreadExecutionQueue, BackgroundWorkerService.Logic" />
       <Queue Id="1" ThreadCount="20" type="BackgroundWorkerService.Logic.Implementation.Internal.ThreadPoolExecutionQueue, BackgroundWorkerService.Logic" />
