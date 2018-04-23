@@ -52,8 +52,8 @@ settingsProviderType="BackgroundWorkerService.Logic.Implementation.Internal.Prov
 </BackgroundWorkerService.Logic.Implementation.Internal.Providers.Configuration.ConfigSettingsProvider>
 ```
 * Settings :
-    * PollFrequency : This determines how often the database is polled to look if there are any new jobs or scheduled jobs that require execution.  It also affects the timing resolution of scheduled jobs (for obvious reasons).
-    * ShutdownTimeout : How long the service can wait before forcing jobs to die.  Set to higher than your longest running job.
+    * PollFrequency : This determines how often the job store is polled to look if there are any new jobs or scheduled jobs that require execution.  It also affects the timing resolution of scheduled jobs (for obvious reasons).
+    * ShutdownTimeout : How long the service can wait when shutting down before forcing jobs to die.  Set to higher than your longest running job.
     * InstanceName : Set this if you want to name the worker service instance (defaults to machine name if null or empty)
     * The Queue Ids are hard coded in the UI so if you change them, you'll have to change the html in the UI as well.
 * You shouldn't need to do too much here, except ensure the limits are set on the _ThreadCount_ properties.
